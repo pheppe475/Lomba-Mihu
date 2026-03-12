@@ -79,7 +79,7 @@ export default function Home() {
                 <span className="relative">
                   <span className="gradient-text">Sendirian</span>
                   <svg className="absolute -bottom-2 left-0 w-full" viewBox="0 0 200 8" fill="none">
-                    <path d="M2 6C50 2 150 2 198 6" stroke="#5bbfa0" strokeWidth="3" strokeLinecap="round" />
+                    <path d="M2 6C50 2 150 2 198 6" stroke="#e85d8a" strokeWidth="3" strokeLinecap="round" />
                   </svg>
                 </span>
                 <br />dalam Perjalanan Ini

@@ -4,14 +4,14 @@ export default {
   theme: {
     extend: {
       colors: {
-        teal: "#1a2f3a",
-        sage: "#5bbfa0",
-        calm: "#a8c5da",
-        sand: "#f0e6d3",
-        "teal-light": "#243d4a",
-        "teal-dark": "#0f1f28",
-        "sage-dark": "#489e85",
-        "sage-light": "#7dd4b8",
+        teal: "#3d1a2a",
+        sage: "#e85d8a",
+        calm: "#f7b8d0",
+        sand: "#fdf0f5",
+        "teal-light": "#4d2238",
+        "teal-dark": "#280f1c",
+        "sage-dark": "#c94070",
+        "sage-light": "#f084aa",
       },
       fontFamily: {
         heading: ["Lora", "serif"],

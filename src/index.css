@@ -5,8 +5,8 @@
 /* === Base Styles === */
 body {
   font-family: 'DM Sans', sans-serif;
-  background-color: #f9f7f4;
-  color: #1a2f3a;
+  background-color: #fdf0f5;
+  color: #3d1a2a;
   overflow-x: hidden;
 }
 
@@ -16,21 +16,21 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #f0e6d3;
+  background: #fce4ef;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #5bbfa0;
+  background: #e85d8a;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #489e85;
+  background: #c94070;
 }
 
 /* === Selection === */
 ::selection {
-  background: #5bbfa0;
+  background: #e85d8a;
   color: white;
 }
 
@@ -119,7 +119,7 @@ html {
   width: 200px;
   height: 200px;
   border-radius: 50%;
-  background: radial-gradient(circle, #5bbfa0 0%, #a8c5da 70%, transparent 100%);
+  background: radial-gradient(circle, #e85d8a 0%, #f7b8d0 70%, transparent 100%);
   display: flex;
   align-items: center;
   justify-content: center;
